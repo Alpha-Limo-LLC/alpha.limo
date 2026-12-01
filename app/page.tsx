@@ -2,8 +2,6 @@ import { Link, Stack, Typography } from '@mui/material'
 import { grey } from '@mui/material/colors'
 import Image from 'next/image'
 import Logo from '../public/assets/images/logo.svg'
-import AnimatedQuote from './src/AnimatedQuote'
-import OpenAiText from './src/ai'
 import config from './src/config'
 
 export const dynamic = 'force-dynamic'
@@ -30,11 +28,6 @@ export default async function Alpha() {
             <Typography variant="h3" color={grey[900]}>
               {config.site_name_short}
             </Typography>
-          </Stack>
-        </div>
-        <div className="flex text-center mt-5">
-          <Stack>
-            <AnimatedQuote text={quoteText} />
           </Stack>
         </div>
         <div className="flex text-center mt-5">
