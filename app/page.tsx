@@ -8,7 +8,6 @@ export const dynamic = 'force-dynamic'
 export const maxDuration = 30
 
 export default async function Alpha() {
-  const quoteText = await OpenAiText()
   return (
     <div>
       <main className="flex min-h-screen w-full flex-col items-center justify-center z-10">
